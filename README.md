@@ -83,20 +83,6 @@ An end-to-end analytics solution built with **Python and Tableau**.
 
 ---
 
-### 📄 Resume Builder Web Application
-
-A responsive web application for creating professional resumes directly in the browser.
-
-* ⚡ Real-time resume preview
-* 📥 PDF download functionality
-* 🧩 Multiple resume templates
-* 💾 `localStorage` data persistence
-* 📱 Mobile-responsive UI
-* 📄 HTML-to-PDF conversion using **jsPDF**
-
-`HTML` `CSS` `JavaScript` `Bootstrap` `jsPDF`
-
----
 
 ## 💼 Experience
 
@@ -120,19 +106,16 @@ Worked with **10,000+ records**, created **5+ interactive dashboards**, and cont
 
 | Certification                                       | Year |
 | --------------------------------------------------- | ---- |
-| ☕ Java Full Stack with React JS & AI — Brainovision | 2024 |
-| 🤖 Google AI-ML Tech Camp — EduSkills               | 2024 |
 | 🌐 Introduction to IoT — NPTEL                      | 2023 |
 | 🧠 AI Fundamentals — IBM SkillsBuild                | 2023 |
 | 💼 Career Edge Young Professional — TCS iON         | 2023 |
-| 🏆 Smart India Hackathon Participant                | 2023 |
 
 ---
 
 ## 🎯 What I'm Interested In
 
 `Data Analytics` • `Data Science` • `Machine Learning`
-`Artificial Intelligence` • `Software Development` • `Full-Stack Development`
+`Artificial Intelligence` • `Software Development`
 
 ---
 
